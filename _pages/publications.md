@@ -5,8 +5,6 @@ permalink: /publications/
 author_profile: true
 ---
 
-Working papers. Each software paper is pinned to the package version it describes; the package itself moves on, the paper does not.
-
 ## Research
 
 **Coverdale, C.** (2026). [*Comparing Theoretical and Observed AI Exposure: Evidence from the Anthropic Economic Index for the United Kingdom*](/publications/uk-ai-exposure/). Working paper, December 2026. \[[PDF](/files/coverdale_uk_ai_exposure_2026.pdf)\] \[[data package](https://CRAN.R-project.org/package=aieconindex)\]
