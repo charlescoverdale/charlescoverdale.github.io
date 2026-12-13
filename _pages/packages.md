@@ -37,7 +37,7 @@ International data access
 | Package | Description | Link |
 |---|---|---|
 | [`fred`](https://github.com/charlescoverdale/fred) | Federal Reserve Economic Data | [CRAN](https://cran.r-project.org/package=fred) |
-| [`readnoaa`](https://github.com/charlescoverdale/readnoaa) | NOAA climate data | [CRAN](https://cran.r-project.org/package=readnoaa) |
+| [`readnoaa`](https://github.com/charlescoverdale/readnoaa) | NOAA climate and tide data | [CRAN](https://cran.r-project.org/package=readnoaa) |
 | [`readecb`](https://github.com/charlescoverdale/readecb) | European Central Bank Data Portal | [CRAN](https://cran.r-project.org/package=readecb) |
 | [`readaec`](https://github.com/charlescoverdale/readaec) | Australian Electoral Commission data | [CRAN](https://cran.r-project.org/package=readaec) |
 | [`ato`](https://github.com/charlescoverdale/ato) | Australian Taxation Office | [CRAN](https://cran.r-project.org/package=ato) |

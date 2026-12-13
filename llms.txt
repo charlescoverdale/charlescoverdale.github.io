@@ -24,7 +24,7 @@ Most fetch live data from the official source and cache it locally; mpshock and 
 - [ukhousing](https://github.com/charlescoverdale/ukhousing): UK Land Registry HPI, Price Paid Data, EPC ratings, planning, PIPR
 - [fred](https://github.com/charlescoverdale/fred): US Federal Reserve FRED (full series plus ALFRED real-time vintages)
 - [readecb](https://github.com/charlescoverdale/readecb): European Central Bank (rates, HICP, exchange rates, monetary aggregates, yield curves)
-- [readnoaa](https://github.com/charlescoverdale/readnoaa): NOAA NCEI daily weather station observations (no API key required)
+- [readnoaa](https://github.com/charlescoverdale/readnoaa): NOAA NCEI weather observations and 30-year climate normals, plus CO-OPS tide predictions and tide-gauge water levels (tides in the GitHub development version until the next CRAN release; no API key required)
 - [readaec](https://github.com/charlescoverdale/readaec): Australian Electoral Commission (House and Senate results since 2007 by division and polling place, by-elections, the 2023 referendum, distribution of preferences)
 - [ato](https://github.com/charlescoverdale/ato): Australian Taxation Office Taxation Statistics via data.gov.au (individuals, companies, superannuation, GST, FBT, PAYG withholding, charities, excise, corporate tax transparency)
 - [aemo](https://github.com/charlescoverdale/aemo): Australian Energy Market Operator NEMweb (5- and 30-minute wholesale prices, demand, unit dispatch, interconnector flows, rooftop solar, bids, FCAS, gas)
