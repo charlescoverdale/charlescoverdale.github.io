@@ -21,7 +21,7 @@ Most fetch live data from the official source and cache it locally; mpshock and 
 - [boe](https://github.com/charlescoverdale/boe): Bank of England (policy rates, bond yields, gilt curves, money supply, lending rates)
 - [hmrc](https://github.com/charlescoverdale/hmrc): HM Revenue and Customs (tax receipts, corporation tax, VAT, income tax, duties, R&D credits)
 - [obr](https://github.com/charlescoverdale/obr): Office for Budget Responsibility (fiscal forecasts, macro projections, long-term sustainability)
-- [ukhousing](https://github.com/charlescoverdale/ukhousing): UK Land Registry HPI, Price Paid Data, EPC ratings, planning, PIPR
+- [ukhousing](https://github.com/charlescoverdale/ukhousing): UK Land Registry HPI, Price Paid Data, planning, PIPR
 - [fred](https://github.com/charlescoverdale/fred): US Federal Reserve FRED (full series plus ALFRED real-time vintages)
 - [readecb](https://github.com/charlescoverdale/readecb): European Central Bank (rates, HICP, exchange rates, monetary aggregates, yield curves)
 - [readnoaa](https://github.com/charlescoverdale/readnoaa): NOAA NCEI weather observations and 30-year climate normals, plus CO-OPS tide predictions and tide-gauge water levels (tides in the GitHub development version until the next CRAN release; no API key required)

@@ -20,6 +20,18 @@ table th:nth-child(3), table td:nth-child(3) { width: 20%; }
 
 I've been an R developer for a decade and have 30 packages for economics and data analysis on CRAN. Source for all of them is on [GitHub](https://github.com/charlescoverdale).
 
+Featured articles
+======
+
+| Article | Package |
+|---|---|
+| [The UK economy in five charts](https://charlescoverdale.github.io/ons/articles/economy.html) | `ons` |
+| [UK interest rates in five charts](https://charlescoverdale.github.io/boe/articles/uk-rates.html) | `boe` |
+| [The US economy in five charts](https://charlescoverdale.github.io/fred/articles/economy.html) | `fred` |
+| [The US coast in five charts](https://charlescoverdale.github.io/readnoaa/articles/coast.html) | `readnoaa` |
+| [A warming world in five weather stations](https://charlescoverdale.github.io/climatekit/articles/stations.html) | `climatekit` |
+| [Case study: the Richmond electorate, 2007 to 2025](https://charlescoverdale.github.io/readaec/articles/richmond-example.html) | `readaec` |
+
 UK data access
 ======
 
@@ -29,7 +41,7 @@ UK data access
 | [`boe`](https://github.com/charlescoverdale/boe) | Bank of England statistical database | [CRAN](https://cran.r-project.org/package=boe) |
 | [`hmrc`](https://github.com/charlescoverdale/hmrc) | HM Revenue and Customs tax statistics | [CRAN](https://cran.r-project.org/package=hmrc) |
 | [`obr`](https://github.com/charlescoverdale/obr) | Office for Budget Responsibility forecasts | [CRAN](https://cran.r-project.org/package=obr) |
-| [`ukhousing`](https://cran.r-project.org/package=ukhousing) | UK housing data (Land Registry, EPC, planning) | [CRAN](https://cran.r-project.org/package=ukhousing) |
+| [`ukhousing`](https://github.com/charlescoverdale/ukhousing) | UK housing data (Land Registry, planning, ONS) | [CRAN](https://cran.r-project.org/package=ukhousing) |
 
 International data access
 ======
@@ -46,7 +58,7 @@ International data access
 | [`readoecd`](https://github.com/charlescoverdale/readoecd) | OECD statistics | [CRAN](https://cran.r-project.org/package=readoecd) |
 | [`readimf`](https://github.com/charlescoverdale/readimf) | International Monetary Fund data (World Economic Outlook, IFS) | [CRAN](https://cran.r-project.org/package=readimf) |
 | [`comtrade`](https://github.com/charlescoverdale/comtrade) | UN Comtrade international trade flows | [CRAN](https://cran.r-project.org/package=comtrade) |
-| [`carbondata`](https://cran.r-project.org/package=carbondata) | Carbon market data (ETS, voluntary registries) | [CRAN](https://cran.r-project.org/package=carbondata) |
+| [`carbondata`](https://github.com/charlescoverdale/carbondata) | Carbon market data (ETS, voluntary registries) | [CRAN](https://cran.r-project.org/package=carbondata) |
 | [`aieconindex`](https://github.com/charlescoverdale/aieconindex) | Anthropic Economic Index (Claude usage by occupation and task) | [CRAN](https://cran.r-project.org/package=aieconindex) |
 
 Applied analysis
@@ -57,13 +69,13 @@ Applied analysis
 | [`nowcast`](https://github.com/charlescoverdale/nowcast) | Economic nowcasting, bridge equations | [CRAN](https://cran.r-project.org/package=nowcast) |
 | [`inflationkit`](https://github.com/charlescoverdale/inflationkit) | CPI decomposition, core measures, Phillips curve | [CRAN](https://cran.r-project.org/package=inflationkit) |
 | [`inflateR`](https://github.com/charlescoverdale/inflateR) | Currency and inflation adjustment | [CRAN](https://cran.r-project.org/package=inflateR) |
-| [`mpshock`](https://cran.r-project.org/package=mpshock) | Monetary policy shock series (US, UK, Australia) | [CRAN](https://cran.r-project.org/package=mpshock) |
+| [`mpshock`](https://github.com/charlescoverdale/mpshock) | Monetary policy shock series (US, UK, Australia) | [CRAN](https://cran.r-project.org/package=mpshock) |
 | [`yieldcurves`](https://github.com/charlescoverdale/yieldcurves) | Yield curve fitting, carry, PCA, duration | [CRAN](https://cran.r-project.org/package=yieldcurves) |
 | [`debtkit`](https://github.com/charlescoverdale/debtkit) | Debt sustainability analysis | [CRAN](https://cran.r-project.org/package=debtkit) |
 | [`greenbook`](https://github.com/charlescoverdale/greenbook) | HM Treasury Green Book cost-benefit analysis primitives | [CRAN](https://cran.r-project.org/package=greenbook) |
 | [`magentabook`](https://github.com/charlescoverdale/magentabook) | HM Treasury Magenta Book policy evaluation primitives | [CRAN](https://cran.r-project.org/package=magentabook) |
 | [`climatekit`](https://github.com/charlescoverdale/climatekit) | 35 climate indices | [CRAN](https://cran.r-project.org/package=climatekit) |
-| [`inequality`](https://cran.r-project.org/package=inequality) | Inequality measurement, decomposition, poverty | [CRAN](https://cran.r-project.org/package=inequality) |
+| [`inequality`](https://github.com/charlescoverdale/inequality) | Inequality measurement, decomposition, poverty | [CRAN](https://cran.r-project.org/package=inequality) |
 | [`predictset`](https://github.com/charlescoverdale/predictset) | Conformal prediction intervals | [CRAN](https://cran.r-project.org/package=predictset) |
 | [`ivcheck`](https://github.com/charlescoverdale/ivcheck) | Instrumental variable validity tests (Kitagawa, Mourifie-Wan, FLL) | [CRAN](https://cran.r-project.org/package=ivcheck) |
 | [`evaluatellm`](https://github.com/charlescoverdale/evaluatellm) | Statistical inference for language model evaluations | [CRAN](https://cran.r-project.org/package=evaluatellm) |
