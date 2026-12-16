@@ -23,14 +23,12 @@ I've been an R developer for a decade and have 30 packages for economics and dat
 Featured articles
 ======
 
-| Article | Package |
-|---|---|
-| [The UK economy in five charts](https://charlescoverdale.github.io/ons/articles/economy.html) | `ons` |
-| [UK interest rates in five charts](https://charlescoverdale.github.io/boe/articles/uk-rates.html) | `boe` |
-| [The US economy in five charts](https://charlescoverdale.github.io/fred/articles/economy.html) | `fred` |
-| [The US coast in five charts](https://charlescoverdale.github.io/readnoaa/articles/coast.html) | `readnoaa` |
-| [A warming world in five weather stations](https://charlescoverdale.github.io/climatekit/articles/stations.html) | `climatekit` |
-| [Case study: the Richmond electorate, 2007 to 2025](https://charlescoverdale.github.io/readaec/articles/richmond-example.html) | `readaec` |
+- [The UK economy in five charts](https://charlescoverdale.github.io/ons/articles/economy.html)
+- [UK interest rates in five charts](https://charlescoverdale.github.io/boe/articles/uk-rates.html)
+- [The US economy in five charts](https://charlescoverdale.github.io/fred/articles/economy.html)
+- [The US coast in five charts](https://charlescoverdale.github.io/readnoaa/articles/coast.html)
+- [A warming world in five weather stations](https://charlescoverdale.github.io/climatekit/articles/stations.html)
+- [Case study: the Richmond electorate, 2007 to 2025](https://charlescoverdale.github.io/readaec/articles/richmond-example.html)
 
 UK data access
 ======
