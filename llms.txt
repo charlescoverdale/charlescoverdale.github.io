@@ -15,13 +15,14 @@ pkgdown reference site (all except greenbook, magentabook, readimf, and aieconin
 
 ## R packages: data access
 
-Most fetch live data from the official source and cache it locally; mpshock and inflateR ship their data bundled. All on CRAN.
+Most fetch live data from the official source and cache it locally; mpshock and inflateR ship their data bundled. All on CRAN except readofgem, which installs from GitHub.
 
 - [ons](https://github.com/charlescoverdale/ons): UK Office for National Statistics (GDP, CPI, unemployment, wages, trade, retail, house prices, public finances, productivity, population)
 - [boe](https://github.com/charlescoverdale/boe): Bank of England (policy rates, bond yields, gilt curves, money supply, lending rates)
 - [hmrc](https://github.com/charlescoverdale/hmrc): HM Revenue and Customs (tax receipts, corporation tax, VAT, income tax, duties, R&D credits)
 - [obr](https://github.com/charlescoverdale/obr): Office for Budget Responsibility (fiscal forecasts, macro projections, long-term sustainability)
 - [ukhousing](https://github.com/charlescoverdale/ukhousing): UK Land Registry HPI, Price Paid Data, planning, PIPR
+- [readofgem](https://github.com/charlescoverdale/readofgem): Ofgem, the GB energy regulator (default tariff cap levels, unit rates, standing charges and cost components by region and payment method, typical bills, retail and wholesale market indicators, household energy debt; bundled RIIO network returns, allowed cost of capital and licensee owners). Not yet on CRAN: `remotes::install_github("charlescoverdale/readofgem")`
 - [fred](https://github.com/charlescoverdale/fred): US Federal Reserve FRED (full series plus ALFRED real-time vintages)
 - [readecb](https://github.com/charlescoverdale/readecb): European Central Bank (rates, HICP, exchange rates, monetary aggregates, yield curves)
 - [readnoaa](https://github.com/charlescoverdale/readnoaa): NOAA NCEI weather observations and 30-year climate normals, plus CO-OPS tide predictions and tide-gauge water levels (tides in the GitHub development version until the next CRAN release; no API key required)

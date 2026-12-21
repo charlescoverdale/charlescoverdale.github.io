@@ -25,6 +25,7 @@ Featured articles
 
 - [The UK economy in five charts](https://charlescoverdale.github.io/ons/articles/economy.html)
 - [UK interest rates in five charts](https://charlescoverdale.github.io/boe/articles/uk-rates.html)
+- [Bills, debt and network returns in five charts](https://charlescoverdale.github.io/readofgem/articles/bills-and-returns.html)
 - [The US economy in five charts](https://charlescoverdale.github.io/fred/articles/economy.html)
 - [The US coast in five charts](https://charlescoverdale.github.io/readnoaa/articles/coast.html)
 - [A warming world in five weather stations](https://charlescoverdale.github.io/climatekit/articles/stations.html)
@@ -40,6 +41,7 @@ UK data access
 | [`hmrc`](https://github.com/charlescoverdale/hmrc) | HM Revenue and Customs tax statistics | [CRAN](https://cran.r-project.org/package=hmrc) |
 | [`obr`](https://github.com/charlescoverdale/obr) | Office for Budget Responsibility forecasts | [CRAN](https://cran.r-project.org/package=obr) |
 | [`ukhousing`](https://github.com/charlescoverdale/ukhousing) | UK housing data (Land Registry, planning, ONS) | [CRAN](https://cran.r-project.org/package=ukhousing) |
+| [`readofgem`](https://github.com/charlescoverdale/readofgem) | Ofgem energy price cap, market indicators and network returns (not yet on CRAN) | [Site](https://charlescoverdale.github.io/readofgem/) |
 
 International data access
 ======
