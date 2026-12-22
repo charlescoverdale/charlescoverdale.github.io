@@ -25,6 +25,6 @@ Bundles thirteen identified monetary policy shock and stance series for the Unit
 
 The standard inequality indices, between-within decomposition, and poverty, tax-progressivity, and polarisation measures behind one interface. Every function takes sampling weights and returns a bootstrap confidence interval on request.
 
-**Coverdale, C.** (2026). [*ivcheck: Tests for Instrumental Variable Validity in R*](/publications/ivcheck/). Working paper, December 2026, describing version 0.1.3. \[[PDF](/files/coverdale_ivcheck_2026.pdf)\] \[[slides](/files/coverdale_ivcheck_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/ivcheck)\] \[[CRAN](https://CRAN.R-project.org/package=ivcheck)\]
+**Coverdale, C.** (2026). [*ivcheck: Tests for Instrumental Variable Validity in R*](/publications/ivcheck/). Working paper, December 2026, describing version 0.1.4. \[[PDF](/files/coverdale_ivcheck_2026.pdf)\] \[[slides](/files/coverdale_ivcheck_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/ivcheck)\] \[[CRAN](https://CRAN.R-project.org/package=ivcheck)\]
 
 Three published falsification tests of the assumptions behind IV estimates of local average treatment effects (Kitagawa 2015; Mourifié and Wan 2017; Frandsen, Lefgren, and Leslie 2023), run on a fitted fixest or ivreg model with one call.
