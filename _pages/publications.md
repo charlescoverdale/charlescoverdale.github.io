@@ -28,3 +28,7 @@ The standard inequality indices, between-within decomposition, and poverty, tax-
 **Coverdale, C.** (2026). [*ivcheck: Tests for Instrumental Variable Validity in R*](/publications/ivcheck/). Working paper, December 2026, describing version 0.1.4. \[[PDF](/files/coverdale_ivcheck_2026.pdf)\] \[[slides](/files/coverdale_ivcheck_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/ivcheck)\] \[[CRAN](https://CRAN.R-project.org/package=ivcheck)\]
 
 Three published falsification tests of the assumptions behind IV estimates of local average treatment effects (Kitagawa 2015; Mourifié and Wan 2017; Frandsen, Lefgren, and Leslie 2023), run on a fitted fixest or ivreg model with one call.
+
+**Coverdale, C.** (2026). [*nowcast: Economic Nowcasting with Bridge Equations and Real-Time Evaluation in R*](/publications/nowcast/). Working paper, December 2026, describing development version 0.1.1.9000. \[[PDF](/files/coverdale_nowcast_2026.pdf)\] \[[slides](/files/coverdale_nowcast_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/nowcast)\] \[[CRAN](https://CRAN.R-project.org/package=nowcast)\]
+
+Estimates quarterly GDP growth before it is published, with bridge equations fitted to monthly indicators, and backtests the result. For US GDP growth from 2012 to 2025, a four-indicator equation follows the collapse and rebound of 2020 far better than the historical mean, and is barely better than it in ordinary quarters.
