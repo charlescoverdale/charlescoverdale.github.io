@@ -17,9 +17,9 @@ Compares observed use of a large language model, from the Anthropic Economic Ind
 
 Computes climate indices from daily weather observations: all 27 ETCCDI core indices, heatwave measures including the Excess Heat Factor, the SPI and SPEI drought indices, and viticultural and thermal-comfort indices. All 54 index functions share one interface and return tidy tables.
 
-**Coverdale, C.** (2026). [*mpshock: An R Package for Cross-Country Monetary Policy Shock Analysis*](/publications/mpshock/). Working paper, December 2026, describing version 0.1.2. \[[PDF](/files/coverdale_mpshock_2026.pdf)\] \[[slides](/files/coverdale_mpshock_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/mpshock)\] \[[CRAN](https://CRAN.R-project.org/package=mpshock)\]
+**Coverdale, C.** (2026). [*mpshock: An R Package for Cross-Country Monetary Policy Shock Analysis*](/publications/mpshock/). Working paper, December 2026, describing development version 0.1.2.9000. \[[PDF](/files/coverdale_mpshock_2026.pdf)\] \[[slides](/files/coverdale_mpshock_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/mpshock)\] \[[CRAN](https://CRAN.R-project.org/package=mpshock)\]
 
-Bundles thirteen identified monetary policy shock and stance series for the United States, United Kingdom, and Australia. Each loads in one call with its source, DOI, and licence. On a common US sample, four identified shocks correlate at only 0.43 to 0.75.
+Bundles thirteen identified monetary policy shock and stance series for the United States, United Kingdom, and Australia. Each loads in one call with its source, DOI, and licence. On a common US sample, four identified shocks correlate at 0.47 to 0.81.
 
 **Coverdale, C.** (2026). [*inequality: Inequality Measurement, Decomposition, and Poverty Analysis in R*](/publications/inequality/). Working paper, December 2026, describing version 0.2.1. \[[PDF](/files/coverdale_inequality_2026.pdf)\] \[[slides](/files/coverdale_inequality_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/inequality)\] \[[CRAN](https://CRAN.R-project.org/package=inequality)\]
 
