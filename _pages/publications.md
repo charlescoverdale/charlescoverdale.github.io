@@ -21,9 +21,9 @@ Computes climate indices from daily weather observations: all 27 ETCCDI core ind
 
 Bundles thirteen identified monetary policy shock and stance series for the United States, United Kingdom, and Australia. Each loads in one call with its source, DOI, and licence. On a common US sample, four identified shocks correlate at 0.47 to 0.81.
 
-**Coverdale, C.** (2026). [*inequality: Inequality Measurement, Decomposition, and Poverty Analysis in R*](/publications/inequality/). Working paper, December 2026, describing version 0.2.1. \[[PDF](/files/coverdale_inequality_2026.pdf)\] \[[slides](/files/coverdale_inequality_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/inequality)\] \[[CRAN](https://CRAN.R-project.org/package=inequality)\]
+**Coverdale, C.** (2026). [*inequality: Inequality Measurement, Decomposition, and Poverty Analysis in R*](/publications/inequality/). Working paper, December 2026, describing development version 0.2.2.9000. \[[PDF](/files/coverdale_inequality_2026.pdf)\] \[[slides](/files/coverdale_inequality_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/inequality)\] \[[CRAN](https://CRAN.R-project.org/package=inequality)\]
 
-The standard inequality indices, between-within decomposition, and poverty, tax-progressivity, and polarisation measures behind one interface. Every function takes sampling weights and returns a bootstrap confidence interval on request.
+The standard inequality indices, between-within decomposition, and poverty, tax-progressivity, and polarisation measures behind one interface. Every measure takes sampling weights, and the indices return bootstrap confidence intervals on request.
 
 **Coverdale, C.** (2026). [*ivcheck: Tests for Instrumental Variable Validity in R*](/publications/ivcheck/). Working paper, December 2026, describing version 0.1.4. \[[PDF](/files/coverdale_ivcheck_2026.pdf)\] \[[slides](/files/coverdale_ivcheck_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/ivcheck)\] \[[CRAN](https://CRAN.R-project.org/package=ivcheck)\]
 
