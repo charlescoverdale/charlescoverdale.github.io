@@ -17,6 +17,6 @@ citation: "Coverdale, C. (2026). mpshock: An R Package for Cross-Country Monetar
 
 Bundles thirteen identified monetary policy shock and stance series for the United States, United Kingdom, and Australia, covering narrative, high-frequency, sign-restriction, informationally-robust, and shadow-rate identifications. Each series loads in one call and carries its source, DOI, and licence. On a common US sample four identified shocks correlate at 0.47 to 0.81, a reason to report results under several identifications.
 
-This version (revised 26 December 2026) describes development version 0.1.2.9000, which is on GitHub. It corrects three series that hold errors in the CRAN release, 0.1.2: `nakamura_steinsson`, `hambur_haque_au` and `beckers_au`. The Australian line in Figure 3 was upside down, and the US correlations have changed (see the corrections at the end of the paper).
+This version (revised 26 December 2026) describes development version 0.1.2.9000, which is on GitHub. It corrects three series that hold errors in the CRAN release, 0.1.2: `nakamura_steinsson`, `hambur_haque_au` and `beckers_au`. The Australian line in Figure 3 was upside down, and the US correlations have changed. Earlier versions also credited three papers with things they do not say (see the corrections at the end of the paper).
 
 [Source (Rmd)](https://github.com/charlescoverdale/mpshock/blob/main/paper/rj_submit/mpshock.Rmd) | [Code](https://github.com/charlescoverdale/mpshock) | [CRAN](https://CRAN.R-project.org/package=mpshock)

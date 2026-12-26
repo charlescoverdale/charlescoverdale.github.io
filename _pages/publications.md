@@ -13,7 +13,7 @@ Compares observed use of a large language model, from the Anthropic Economic Ind
 
 ## Software papers
 
-**Coverdale, C.** (2026). [*climatekit: Unified Climate Indices for Temperature, Precipitation, and Drought in R*](/publications/climatekit/). Working paper, December 2026, describing version 0.2.3. \[[PDF](/files/coverdale_climatekit_2026.pdf)\] \[[slides](/files/coverdale_climatekit_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/climatekit)\] \[[CRAN](https://CRAN.R-project.org/package=climatekit)\]
+**Coverdale, C.** (2026). [*climatekit: Unified Climate Indices for Temperature, Precipitation, and Drought in R*](/publications/climatekit/). Working paper, December 2026, describing development version 0.2.4.9000. \[[PDF](/files/coverdale_climatekit_2026.pdf)\] \[[slides](/files/coverdale_climatekit_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/climatekit)\] \[[CRAN](https://CRAN.R-project.org/package=climatekit)\]
 
 Computes climate indices from daily weather observations: all 27 ETCCDI core indices, heatwave measures including the Excess Heat Factor, the SPI and SPEI drought indices, and viticultural and thermal-comfort indices. All 54 index functions share one interface and return tidy tables.
 
@@ -27,7 +27,7 @@ The standard inequality indices, between-within decomposition, and poverty, tax-
 
 **Coverdale, C.** (2026). [*ivcheck: Tests for Instrumental Variable Validity in R*](/publications/ivcheck/). Working paper, December 2026, describing version 0.1.4. \[[PDF](/files/coverdale_ivcheck_2026.pdf)\] \[[slides](/files/coverdale_ivcheck_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/ivcheck)\] \[[CRAN](https://CRAN.R-project.org/package=ivcheck)\]
 
-Three published falsification tests of the assumptions behind IV estimates of local average treatment effects (Kitagawa 2015; Mourifié and Wan 2017; Frandsen, Lefgren, and Leslie 2023), run on a fitted fixest or ivreg model with one call.
+Three falsification tests of the assumptions behind IV estimates of local average treatment effects (Kitagawa 2015; the inequalities of Mourifié and Wan 2017; Frandsen, Lefgren, and Leslie 2023), run on a fitted fixest or ivreg model with one call.
 
 **Coverdale, C.** (2026). [*nowcast: Economic Nowcasting with Bridge Equations and Real-Time Evaluation in R*](/publications/nowcast/). Working paper, December 2026, describing development version 0.1.1.9000. \[[PDF](/files/coverdale_nowcast_2026.pdf)\] \[[slides](/files/coverdale_nowcast_slides_2026.pdf)\] \[[code](https://github.com/charlescoverdale/nowcast)\] \[[CRAN](https://CRAN.R-project.org/package=nowcast)\]
 
