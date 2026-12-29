@@ -10,39 +10,39 @@
 Each R package below ships an `llms-full.txt` with full signatures, arguments, return types, and runnable examples at:
 `https://raw.githubusercontent.com/charlescoverdale/{package}/main/llms-full.txt`
 
-pkgdown reference site (all except greenbook, magentabook, readimf, and aieconindex) at:
+pkgdown reference site (all except greenbook, magentabook and readimf) at:
 `https://charlescoverdale.github.io/{package}/`
 
 ## R packages: data access
 
 Most fetch live data from the official source and cache it locally; mpshock and inflateR ship their data bundled. All on CRAN except readofgem, which installs from GitHub.
 
-- [ons](https://github.com/charlescoverdale/ons): UK Office for National Statistics (GDP, CPI, unemployment, wages, trade, retail, house prices, public finances, productivity, population)
+- [ons](https://github.com/charlescoverdale/ons): UK Office for National Statistics (GDP, inflation, unemployment, employment, wages, trade, retail sales, and any other series by its code)
 - [boe](https://github.com/charlescoverdale/boe): Bank of England (policy rates, bond yields, gilt curves, money supply, lending rates)
-- [hmrc](https://github.com/charlescoverdale/hmrc): HM Revenue and Customs (tax receipts, corporation tax, VAT, income tax, duties, R&D credits)
-- [obr](https://github.com/charlescoverdale/obr): Office for Budget Responsibility (fiscal forecasts, macro projections, long-term sustainability)
-- [ukhousing](https://github.com/charlescoverdale/ukhousing): UK Land Registry HPI, Price Paid Data, planning, PIPR
+- [hmrc](https://github.com/charlescoverdale/hmrc): HM Revenue and Customs (tax receipts by tax, income tax by income, the tax gap, property transactions)
+- [obr](https://github.com/charlescoverdale/obr): Office for Budget Responsibility (public finances, every forecast since 2010 by vintage, policy measures, headroom against the fiscal rules)
+- [ukhousing](https://github.com/charlescoverdale/ukhousing): UK house prices, individual sales, private rents and planning applications
 - [readofgem](https://github.com/charlescoverdale/readofgem): Ofgem, the GB energy regulator (default tariff cap levels, unit rates, standing charges and cost components by region and payment method, typical bills, retail and wholesale market indicators, household energy debt; bundled RIIO network returns, allowed cost of capital and licensee owners). Not yet on CRAN: `remotes::install_github("charlescoverdale/readofgem")`
 - [fred](https://github.com/charlescoverdale/fred): US Federal Reserve FRED (full series plus ALFRED real-time vintages)
-- [readecb](https://github.com/charlescoverdale/readecb): European Central Bank (rates, HICP, exchange rates, monetary aggregates, yield curves)
+- [readecb](https://github.com/charlescoverdale/readecb): European Central Bank (policy rates, the cost of borrowing by country, inflation, exchange rates, money supply, yield curve)
 - [readnoaa](https://github.com/charlescoverdale/readnoaa): NOAA NCEI weather observations and 30-year climate normals, plus CO-OPS tide predictions and tide-gauge water levels (tides in the GitHub development version until the next CRAN release; no API key required)
-- [readaec](https://github.com/charlescoverdale/readaec): Australian Electoral Commission (House and Senate results since 2007 by division and polling place, by-elections, the 2023 referendum, distribution of preferences)
-- [ato](https://github.com/charlescoverdale/ato): Australian Taxation Office Taxation Statistics via data.gov.au (individuals, companies, superannuation, GST, FBT, PAYG withholding, charities, excise, corporate tax transparency)
-- [aemo](https://github.com/charlescoverdale/aemo): Australian Energy Market Operator NEMweb (5- and 30-minute wholesale prices, demand, unit dispatch, interconnector flows, rooftop solar, bids, FCAS, gas)
-- [cer](https://github.com/charlescoverdale/cer): Australian Clean Energy Regulator (ACCU project register, Safeguard Mechanism baselines and emissions, LRET and SRES, NGER, Quarterly Carbon Market Reports)
-- [readoecd](https://github.com/charlescoverdale/readoecd): OECD cross-country economic and social indicators
-- [readimf](https://github.com/charlescoverdale/readimf): International Monetary Fund via the SDMX 3.0 API (World Economic Outlook with vintages, retired-IFS migration crosswalk, COFER reserves, commodity prices, government finance)
+- [readaec](https://github.com/charlescoverdale/readaec): Australian Electoral Commission (House of Representatives results since 2004 by seat and polling place, swings, turnout, members elected)
+- [ato](https://github.com/charlescoverdale/ato): Australian Taxation Office Taxation Statistics via data.gov.au (individuals by postcode and occupation, companies, the largest taxpayers, and any other file in the catalogue)
+- [aemo](https://github.com/charlescoverdale/aemo): Australian Energy Market Operator NEMweb (wholesale prices, demand, output of each generating unit, flows between regions)
+- [cer](https://github.com/charlescoverdale/cer): Australian Clean Energy Regulator (carbon credit projects and methods, Safeguard Mechanism facilities and baselines, company emissions, rooftop solar installations)
+- [readoecd](https://github.com/charlescoverdale/readoecd): OECD GDP, inflation, unemployment and tax for member countries
+- [readimf](https://github.com/charlescoverdale/readimf): International Monetary Fund via the SDMX 3.0 API (World Economic Outlook with vintages, consumer prices, and any other IMF dataset)
 - [comtrade](https://github.com/charlescoverdale/comtrade): UN Comtrade bilateral trade flows with RCA, HHI, and trade balance analysis
 - [mpshock](https://github.com/charlescoverdale/mpshock): 13 curated monetary policy shock series across US, UK, and AU
-- [carbondata](https://github.com/charlescoverdale/carbondata): ETS and voluntary carbon markets (EU, UK, RGGI, California, Verra, Gold Standard)
-- [aieconindex](https://github.com/charlescoverdale/aieconindex): Anthropic Economic Index (Claude usage mapped to O*NET occupations and tasks, country breakdowns, labour market exposure tables, release comparison, concentration metrics)
-- [inflateR](https://github.com/charlescoverdale/inflateR): Currency conversion and CPI utilities across countries
+- [carbondata](https://github.com/charlescoverdale/carbondata): Emissions trading schemes: emissions in the EU and UK, free allowances in the EU, allowances by state in RGGI, and auction prices in the EU and California
+- [aieconindex](https://github.com/charlescoverdale/aieconindex): Anthropic Economic Index (use of Claude by task, occupation and country, joined to other data by occupation code)
+- [inflateR](https://github.com/charlescoverdale/inflateR): Old prices in today's money for 13 currencies, by consumer prices or the GDP deflator
 
 ## R packages: applied analysis
 
 Pure computation, no network access required. Good for analysis on any data frame.
 
-- [climatekit](https://github.com/charlescoverdale/climatekit): 35 climate indices from daily weather (frost days, SPI/SPEI drought, growing degree days, Huglin, heat index, fire danger)
+- [climatekit](https://github.com/charlescoverdale/climatekit): 54 climate indices from daily weather (frost days, SPI/SPEI drought, growing degree days, Huglin, heat index, fire danger)
 - [inequality](https://github.com/charlescoverdale/inequality): Gini, Theil, Atkinson, Palma, income shares, group decomposition and poverty (headcount, gap, severity), with survey weights and tested confidence intervals
 - [inflationkit](https://github.com/charlescoverdale/inflationkit): Core inflation, persistence, Phillips curve, sticky/flexible decomposition, forecast evaluation
 - [yieldcurves](https://github.com/charlescoverdale/yieldcurves): Nelson-Siegel, Svensson, carry, rolldown, z-spread, duration, PCA factor decomposition
@@ -50,9 +50,9 @@ Pure computation, no network access required. Good for analysis on any data fram
 - [nowcast](https://github.com/charlescoverdale/nowcast): Bridge equations, mixed-frequency alignment, ragged edge handling, forecast backtesting
 - [predictset](https://github.com/charlescoverdale/predictset): Conformal prediction (regression, classification, Mondrian, weighted, adaptive conformal inference)
 - [ivcheck](https://github.com/charlescoverdale/ivcheck): Instrumental-variable validity tests (Kitagawa, Mourifie-Wan, Frandsen-Lefgren-Leslie)
-- [greenbook](https://github.com/charlescoverdale/greenbook): HM Treasury Green Book cost-benefit primitives (kinked STPR, discount factors, NPV, equivalent annual cost, GDP deflator rebasing, vintaged parameter tables)
-- [magentabook](https://github.com/charlescoverdale/magentabook): HM Treasury Magenta Book evaluation primitives (theory of change, evaluation planning, power and MDE including cluster and stepped-wedge designs, Maryland SMS ratings, difference-in-differences, interrupted time series)
-- [evaluatellm](https://github.com/charlescoverdale/evaluatellm): Statistical inference for language model evaluations (clustered standard errors, paired model comparisons, power and MDE, judge agreement, prediction-powered inference, bootstrap rank intervals, Bradley-Terry ratings)
+- [greenbook](https://github.com/charlescoverdale/greenbook): Cost-benefit analysis under HM Treasury's Green Book (discounting, net present value, optimism bias, carbon and life values, constant prices)
+- [magentabook](https://github.com/charlescoverdale/magentabook): Policy evaluation in the spirit of HM Treasury's Magenta Book (sample size and power, including cluster and stepped-wedge designs, and cost-effectiveness)
+- [evaluatellm](https://github.com/charlescoverdale/evaluatellm): Statistical inference for language model evaluations (clustered standard errors, paired model comparisons, power, prediction-powered inference)
 
 ## AI and Claude Code skills
 
