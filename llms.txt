@@ -7,6 +7,8 @@
 - Substack: https://charlescoverdale.com
 - Contact: charles.f.coverdale@gmail.com
 
+The GitHub versions are ahead of CRAN for now. The descriptions below and the reference files are for the GitHub versions. The CRAN releases are older: they lack some of these functions, arguments and corrections. New CRAN releases are planned for early 2027. Until then, install from GitHub.
+
 Each R package below ships an `llms-full.txt` with full signatures, arguments, return types, and runnable examples at:
 `https://raw.githubusercontent.com/charlescoverdale/{package}/main/llms-full.txt`
 
@@ -43,7 +45,7 @@ Most fetch live data from the official source and cache it locally; mpshock and 
 Pure computation, no network access required. Good for analysis on any data frame.
 
 - [climatekit](https://github.com/charlescoverdale/climatekit): 54 climate indices from daily weather (frost days, SPI/SPEI drought, growing degree days, Huglin, heat index, fire danger)
-- [inequality](https://github.com/charlescoverdale/inequality): Gini, Theil, Atkinson, Palma, income shares, group decomposition and poverty (headcount, gap, severity), with survey weights and tested confidence intervals
+- [inequality](https://github.com/charlescoverdale/inequality): Gini, Theil, Atkinson, Palma, income shares, group decomposition and poverty (headcount, gap, severity), with survey weights and confidence intervals
 - [inflationkit](https://github.com/charlescoverdale/inflationkit): Core inflation, persistence, Phillips curve, sticky/flexible decomposition, forecast evaluation
 - [yieldcurves](https://github.com/charlescoverdale/yieldcurves): Nelson-Siegel, Svensson, carry, rolldown, z-spread, duration, PCA factor decomposition
 - [debtkit](https://github.com/charlescoverdale/debtkit): Debt sustainability analysis, Bohn test, fan charts, IMF-style stress tests, EC S1/S2 gaps
@@ -61,10 +63,11 @@ Pure computation, no network access required. Good for analysis on any data fram
 
 ## Quick start for agents
 
-Install any package from CRAN and call it directly:
+Install the version that the reference files describe from GitHub, and call it directly:
 
 ```r
-install.packages("ons")
+# install.packages("remotes")
+remotes::install_github("charlescoverdale/ons")
 library(ons)
 gdp <- ons_gdp(measure = "level", from = "2020-01-01")
 ```

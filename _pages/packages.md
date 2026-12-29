@@ -20,6 +20,8 @@ table th:nth-child(3), table td:nth-child(3) { width: 20%; }
 
 I've been an R developer for a decade and have 30 packages for economics and data analysis on CRAN. Source for all of them is on [GitHub](https://github.com/charlescoverdale).
 
+**The GitHub versions are ahead of CRAN for now.** They hold corrections and new functions that the CRAN releases do not have yet, and new CRAN releases are planned for early 2027. Until then, please install from GitHub, for example `remotes::install_github("charlescoverdale/ons")`. This page describes the GitHub versions.
+
 Featured articles
 ======
 
@@ -48,7 +50,7 @@ International data access
 | Package | Description | Link |
 |---|---|---|
 | [`fred`](https://github.com/charlescoverdale/fred) | Federal Reserve Economic Data | [CRAN](https://cran.r-project.org/package=fred) |
-| [`readnoaa`](https://github.com/charlescoverdale/readnoaa) | NOAA climate and tide data | [CRAN](https://cran.r-project.org/package=readnoaa) |
+| [`readnoaa`](https://github.com/charlescoverdale/readnoaa) | NOAA climate data (and tides, on GitHub only for now) | [CRAN](https://cran.r-project.org/package=readnoaa) |
 | [`readecb`](https://github.com/charlescoverdale/readecb) | European Central Bank Data Portal | [CRAN](https://cran.r-project.org/package=readecb) |
 | [`readaec`](https://github.com/charlescoverdale/readaec) | Australian Electoral Commission data | [CRAN](https://cran.r-project.org/package=readaec) |
 | [`ato`](https://github.com/charlescoverdale/ato) | Australian Taxation Office tax statistics | [CRAN](https://cran.r-project.org/package=ato) |

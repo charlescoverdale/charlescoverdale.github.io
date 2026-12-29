@@ -2,7 +2,7 @@
 title: "inequality: Inequality Measurement, Decomposition, and Poverty Analysis in R"
 collection: publications
 permalink: /publications/inequality/
-date: 2026-12-05
+date: 2026-12-29
 order: 4
 authors:
   - "Coverdale, Charles"

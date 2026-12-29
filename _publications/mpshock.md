@@ -2,7 +2,7 @@
 title: "mpshock: An R Package for Cross-Country Monetary Policy Shock Analysis"
 collection: publications
 permalink: /publications/mpshock/
-date: 2026-12-05
+date: 2026-12-29
 order: 3
 authors:
   - "Coverdale, Charles"
