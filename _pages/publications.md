@@ -7,9 +7,9 @@ author_profile: true
 
 ## Research
 
-**Coverdale, C.** (2026). [*Comparing Theoretical and Observed AI Exposure: Evidence from the Anthropic Economic Index for the United Kingdom*](/publications/uk-ai-exposure/). Working paper, December 2026. \[[PDF](/files/coverdale_uk_ai_exposure_2026.pdf)\] \[[data package](https://CRAN.R-project.org/package=aieconindex)\]
+**Coverdale, C.** (2026). [*Comparing Theoretical and Observed AI Exposure: Evidence from the Anthropic Economic Index for the United Kingdom*](/publications/uk-ai-exposure/). Working paper, December 2026. \[[PDF](/files/coverdale_uk_ai_exposure_2026.pdf)\] \[[data package](https://github.com/charlescoverdale/aieconindex)\]
 
-Compares observed use of a large language model, from the Anthropic Economic Index, with the theoretical AI exposure measure of Felten, Raj, and Seamans (2023) across UK occupations. Across 19 major groups the rank correlation is 0.52 (bootstrap 95% interval 0.08 to 0.81): theory is a fair guide to the broad ordering and a poor one at the extremes. Legal occupations rank first in theory and eleventh in use.
+Sets what Claude is used for in the United Kingdom, from the Anthropic Economic Index, against the theoretical AI exposure score of Felten, Raj, and Seamans (2023). Across 22 major occupational groups the rank correlation for 2025 is 0.75 (bootstrap 95% interval 0.40 to 0.92). Most of that is the split between office and manual work, which a plain yes/no label shows as well, and the score does not rank the office groups. The data show what conversations are about, not who is asking. This version corrects an earlier one that reported 0.52 from one week of data; with its errors corrected, that week gives 0.40.
 
 ## Software papers
 
