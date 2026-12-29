@@ -43,7 +43,7 @@ Most fetch live data from the official source and cache it locally; mpshock and 
 Pure computation, no network access required. Good for analysis on any data frame.
 
 - [climatekit](https://github.com/charlescoverdale/climatekit): 35 climate indices from daily weather (frost days, SPI/SPEI drought, growing degree days, Huglin, heat index, fire danger)
-- [inequality](https://github.com/charlescoverdale/inequality): Gini, Theil, Atkinson, Palma, poverty (FGT, Sen), concentration index, growth incidence, polarisation
+- [inequality](https://github.com/charlescoverdale/inequality): Gini, Theil, Atkinson, Palma, income shares, group decomposition and poverty (headcount, gap, severity), with survey weights and tested confidence intervals
 - [inflationkit](https://github.com/charlescoverdale/inflationkit): Core inflation, persistence, Phillips curve, sticky/flexible decomposition, forecast evaluation
 - [yieldcurves](https://github.com/charlescoverdale/yieldcurves): Nelson-Siegel, Svensson, carry, rolldown, z-spread, duration, PCA factor decomposition
 - [debtkit](https://github.com/charlescoverdale/debtkit): Debt sustainability analysis, Bohn test, fan charts, IMF-style stress tests, EC S1/S2 gaps

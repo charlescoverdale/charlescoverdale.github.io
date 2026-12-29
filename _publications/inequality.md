@@ -7,7 +7,7 @@ order: 4
 authors:
   - "Coverdale, Charles"
 keywords: "inequality; Gini coefficient; poverty measurement; decomposition; survey weights; R"
-excerpt: "Measures income and wealth inequality with the standard indices (Gini, S-Gini, Theil, Atkinson, Kolm, Palma, percentile ratios), decomposes it between and within groups, and computes poverty, growth-incidence, tax-progressivity, and polarisation measures. Every measure takes sampling weights, and the indices return bootstrap confidence intervals on request."
+excerpt: "Measures how unequal a set of incomes is, with the standard indices (Gini, Theil, Atkinson, Palma, income shares, percentile ratios), splits inequality between and within groups, and computes the poverty headcount, gap and severity. Every measure takes survey weights. Confidence intervals follow the method that Davidson (2009) recommends for the Gini, and the paper reports how often they hold the true value in simulated samples."
 paperurl: "https://charlescoverdale.github.io/files/coverdale_inequality_2026.pdf"
 slidesurl: "https://charlescoverdale.github.io/files/coverdale_inequality_slides_2026.pdf"
 citation: "Coverdale, C. (2026). inequality: Inequality Measurement, Decomposition, and Poverty Analysis in R. Working paper."
@@ -15,8 +15,8 @@ citation: "Coverdale, C. (2026). inequality: Inequality Measurement, Decompositi
 
 ## Abstract
 
-Measures income and wealth inequality with the standard indices (Gini, S-Gini, Theil, Atkinson, Kolm, Palma, percentile ratios), decomposes it between and within groups, and computes poverty, growth-incidence, tax-progressivity, and polarisation measures. Every measure takes sampling weights, and the indices return bootstrap confidence intervals on request.
+Measures how unequal a set of incomes is, with the standard indices (Gini, Theil, Atkinson, Palma, income shares, percentile ratios), splits inequality between and within groups, and computes the poverty headcount, gap and severity. Every measure takes survey weights. Confidence intervals follow the method that Davidson (2009) recommends for the Gini, and the paper reports how often they hold the true value in simulated samples.
 
-This version (revised 26 December 2026) describes development version 0.2.2.9000, which is on GitHub and corrects errors in the CRAN release, 0.2.2. The growth incidence curve in Figure 4 was measured at the wrong percentiles. The earlier version also said that the ranking in the case study could not reverse, and recommended the bootstrap interval for heavy-tailed incomes; both were wrong (see the corrections at the end of the paper).
+This version (revised 29 December 2026) describes development version 0.2.2.9000, which is on GitHub. It has fewer functions than the CRAN release, 0.2.2, and more reliable confidence intervals: with 50 lognormal incomes, the 95% interval for the Gini held the true value 94% of the time in simulations, where the percentile bootstrap used before held it 84% of the time. Earlier versions of this paper covered measures that the package no longer has, and contained some wrong statements. The end of the paper lists them.
 
 [Source (Rmd)](https://github.com/charlescoverdale/inequality/blob/main/paper/rj_submit/inequality.Rmd) | [Code](https://github.com/charlescoverdale/inequality) | [CRAN](https://CRAN.R-project.org/package=inequality)
