@@ -44,14 +44,14 @@ Most fetch live data from the official source and cache it locally; mpshock and 
 
 Pure computation, no network access required. Good for analysis on any data frame.
 
-- [climatekit](https://github.com/charlescoverdale/climatekit): 54 climate indices from daily weather (frost days, SPI/SPEI drought, growing degree days, Huglin, heat index, fire danger)
+- [climatekit](https://github.com/charlescoverdale/climatekit): 47 climate indices from daily weather (frost days, SPI/SPEI drought, growing degree days, Huglin, heat index)
 - [inequality](https://github.com/charlescoverdale/inequality): Gini, Theil, Atkinson, Palma, income shares, group decomposition and poverty (headcount, gap, severity), with survey weights and confidence intervals
-- [inflationkit](https://github.com/charlescoverdale/inflationkit): Core inflation, persistence, Phillips curve, sticky/flexible decomposition, forecast evaluation
+- [inflationkit](https://github.com/charlescoverdale/inflationkit): Core inflation, persistence, Phillips curve, sticky/flexible decomposition, forecast comparison
 - [yieldcurves](https://github.com/charlescoverdale/yieldcurves): Nelson-Siegel, Svensson, carry, rolldown, z-spread, duration, PCA factor decomposition
 - [debtkit](https://github.com/charlescoverdale/debtkit): Debt sustainability analysis, Bohn test, fan charts, IMF-style stress tests, EC S1/S2 gaps
 - [nowcast](https://github.com/charlescoverdale/nowcast): Bridge equations, mixed-frequency alignment, ragged edge handling, forecast backtesting
 - [predictset](https://github.com/charlescoverdale/predictset): Conformal prediction (regression, classification, Mondrian, weighted, adaptive conformal inference)
-- [ivcheck](https://github.com/charlescoverdale/ivcheck): Instrumental-variable validity tests (Kitagawa, Mourifie-Wan, Frandsen-Lefgren-Leslie)
+- [ivcheck](https://github.com/charlescoverdale/ivcheck): Instrumental-variable validity tests (Kitagawa, Mourifie-Wan)
 - [greenbook](https://github.com/charlescoverdale/greenbook): Cost-benefit analysis under HM Treasury's Green Book (discounting, net present value, optimism bias, carbon and life values, constant prices)
 - [magentabook](https://github.com/charlescoverdale/magentabook): Policy evaluation in the spirit of HM Treasury's Magenta Book (sample size and power, including cluster and stepped-wedge designs, and cost-effectiveness)
 - [evaluatellm](https://github.com/charlescoverdale/evaluatellm): Statistical inference for language model evaluations (clustered standard errors, paired model comparisons, power, prediction-powered inference)
