@@ -20,11 +20,11 @@ pkgdown reference site (all except greenbook, magentabook and readimf) at:
 Most fetch live data from the official source and cache it locally; mpshock and inflateR ship their data bundled. All on CRAN except readofgem, which installs from GitHub.
 
 - [ons](https://github.com/charlescoverdale/ons): UK Office for National Statistics (GDP, inflation, unemployment, employment, wages, trade, retail sales, and any other series by its code)
-- [boe](https://github.com/charlescoverdale/boe): Bank of England (policy rates, bond yields, gilt curves, money supply, lending rates)
+- [boe](https://github.com/charlescoverdale/boe): Bank of England (Bank Rate and SONIA, gilt and other yield curves, exchange rates, mortgage rates, consumer credit, money supply, interest rate votes and forecasts, and any other series by its code)
 - [hmrc](https://github.com/charlescoverdale/hmrc): HM Revenue and Customs (tax receipts by tax, income tax by income, the tax gap, property transactions)
-- [obr](https://github.com/charlescoverdale/obr): Office for Budget Responsibility (public finances, every forecast since 2010 by vintage, policy measures, headroom against the fiscal rules)
-- [ukhousing](https://github.com/charlescoverdale/ukhousing): UK house prices, individual sales, private rents and planning applications
-- [readofgem](https://github.com/charlescoverdale/readofgem): Ofgem, the GB energy regulator (default tariff cap levels, unit rates, standing charges and cost components by region and payment method, typical bills, retail and wholesale market indicators, household energy debt; bundled RIIO network returns, allowed cost of capital and licensee owners). Not yet on CRAN: `remotes::install_github("charlescoverdale/readofgem")`
+- [obr](https://github.com/charlescoverdale/obr): Office for Budget Responsibility (public finances, every forecast since 2010 by vintage, policy measures, headroom against the government's stability rule)
+- [ukhousing](https://github.com/charlescoverdale/ukhousing): UK house prices, individual sales, private rents, and planning records for England such as conservation areas and brownfield land
+- [readofgem](https://github.com/charlescoverdale/readofgem): Ofgem, the GB energy regulator (the price cap's unit rates and standing charges by region and payment method, the costs behind the cap, annual bills for any amount of energy, retail and wholesale market indicators, household energy debt; bundled RIIO network returns and allowed cost of capital). Not yet on CRAN: `remotes::install_github("charlescoverdale/readofgem")`
 - [fred](https://github.com/charlescoverdale/fred): US Federal Reserve FRED (full series plus ALFRED real-time vintages)
 - [readecb](https://github.com/charlescoverdale/readecb): European Central Bank (policy rates, the cost of borrowing by country, inflation, exchange rates, money supply, yield curve)
 - [readnoaa](https://github.com/charlescoverdale/readnoaa): NOAA NCEI weather observations and 30-year climate normals, plus CO-OPS tide predictions and tide-gauge water levels (tides in the GitHub development version until the next CRAN release; no API key required)
@@ -37,7 +37,7 @@ Most fetch live data from the official source and cache it locally; mpshock and 
 - [comtrade](https://github.com/charlescoverdale/comtrade): UN Comtrade bilateral trade flows with RCA, HHI, and trade balance analysis
 - [mpshock](https://github.com/charlescoverdale/mpshock): 13 curated monetary policy shock series across US, UK, and AU
 - [carbondata](https://github.com/charlescoverdale/carbondata): Emissions trading schemes: emissions in the EU and UK, free allowances in the EU, allowances by state in RGGI, and auction prices in the EU and California
-- [aieconindex](https://github.com/charlescoverdale/aieconindex): Anthropic Economic Index (use of Claude by task, occupation and country, joined to other data by occupation code)
+- [aieconindex](https://github.com/charlescoverdale/aieconindex): Anthropic Economic Index (use of Claude by task, occupation, country and month, and what changed in the measurement between releases)
 - [inflateR](https://github.com/charlescoverdale/inflateR): Old prices in today's money for 13 currencies, by consumer prices or the GDP deflator
 
 ## R packages: applied analysis
@@ -46,7 +46,7 @@ Pure computation, no network access required. Good for analysis on any data fram
 
 - [climatekit](https://github.com/charlescoverdale/climatekit): 47 climate indices from daily weather (frost days, SPI/SPEI drought, growing degree days, Huglin, heat index)
 - [inequality](https://github.com/charlescoverdale/inequality): Gini, Theil, Atkinson, Palma, income shares, group decomposition and poverty (headcount, gap, severity), with survey weights and confidence intervals
-- [inflationkit](https://github.com/charlescoverdale/inflationkit): Core inflation, persistence, Phillips curve, sticky/flexible decomposition, forecast comparison
+- [inflationkit](https://github.com/charlescoverdale/inflationkit): What each item adds to inflation, core measures, trend, persistence, Phillips curves, forecast tests
 - [yieldcurves](https://github.com/charlescoverdale/yieldcurves): Nelson-Siegel, Svensson, carry, rolldown, z-spread, duration, PCA factor decomposition
 - [debtkit](https://github.com/charlescoverdale/debtkit): Debt sustainability analysis, Bohn test, fan charts, IMF-style stress tests, EC S1/S2 gaps
 - [nowcast](https://github.com/charlescoverdale/nowcast): Bridge equations, mixed-frequency alignment, ragged edge handling, forecast backtesting
