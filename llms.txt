@@ -35,7 +35,7 @@ Most fetch live data from the official source and cache it locally; mpshock and 
 - [readoecd](https://github.com/charlescoverdale/readoecd): OECD GDP, inflation, unemployment and tax for member countries
 - [readimf](https://github.com/charlescoverdale/readimf): International Monetary Fund via the SDMX 3.0 API (World Economic Outlook with vintages, consumer prices, and any other IMF dataset)
 - [comtrade](https://github.com/charlescoverdale/comtrade): UN Comtrade bilateral trade flows with RCA, HHI, and trade balance analysis
-- [mpshock](https://github.com/charlescoverdale/mpshock): 13 curated monetary policy shock series across US, UK, and AU
+- [mpshock](https://github.com/charlescoverdale/mpshock): 12 curated monetary policy shock series and one shadow rate across US, UK, and AU
 - [carbondata](https://github.com/charlescoverdale/carbondata): Emissions trading schemes: emissions in the EU and UK, free allowances in the EU, allowances by state in RGGI, and auction prices in the EU and California
 - [aieconindex](https://github.com/charlescoverdale/aieconindex): Anthropic Economic Index (use of Claude by task, occupation, country and month, and what changed in the measurement between releases)
 - [inflateR](https://github.com/charlescoverdale/inflateR): Old prices in today's money for 13 currencies, by consumer prices or the GDP deflator
